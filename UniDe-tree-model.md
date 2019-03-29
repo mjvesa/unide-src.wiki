@@ -28,9 +28,10 @@ In this format each instruction is on its own line. Obtaining an array of instru
 When executing this code, first “div” is pushed onto stack. Then “(“ creates a new element. It pops “div” off the stack and uses it as the parameter to createElement. Next “style” is pushed onto stack and then “background-color: red”. “=” pops them of the stack and sets the attribute “style” to the value “background-color: red”. After that “id” is read, then “my-div”. “=” is encountered and the id attribute of the element is set to “my-div”. Next “span” is pushed onto stack and “(“ creates a new span element. After that, “textContent” is pushed and “this is a span” after that. Now, when “=” is encountered, the value is a property of the span element. It is then set as a property instead of using setAttribute on the element. Finally, “)” is interpreted and we step the the parent element. The final “)” causes another step to the parent. The initial element now contains a complete DOM subtree and can be appended to the UI.
 
 The EBNF definition of the syntax of the language is as follows:
-
+```
 Component ::= tagname '(' {Attribute} {Component} ')'
 Attribute ::= attributename attributevalue '='
+```
 
 There are a few properties of this language that make it a great choice for the model:
 
