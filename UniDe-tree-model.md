@@ -1,4 +1,4 @@
-The core of UniDe is the model. The model is represented as program for a stack-based virtual machine. The virtual machine contains four instructions, which is sufficient to represent any UI structure. The instructions are as follows:
+The core of UniDe is the model. The model is represented as program for a stack-based virtual machine. The virtual machine contains four instructions, which is sufficient to express tree structures that could be done with HTML. The instructions are as follows:
 
 ( creates a new subtree
 ) ends a subtree
