@@ -1,4 +1,4 @@
-The Flow exporter produces a purely server side Java project. It uses Maven for building. To build the project, execute
+The Java exporter produces a purely server side Java project. It uses Maven for building. To build the project, execute
 
 `mvn package`
 
